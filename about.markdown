@@ -7,8 +7,8 @@ permalink: /about/
 Alexandros Goulielmos   
 Senior Software Engineer - Greece   
 
-Current company: Ionia   
-Previous: Intralot, Athens Stock Exchange, Info-Quest, Intrasoft International   
+Current company: Digitech   
+Previous: Ionia, Intralot, Athens Stock Exchange, Info-Quest, Intrasoft International   
 
 Education:   
 National Technical University of Athens - Electrical and Computer Engineering   
